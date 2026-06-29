@@ -1,0 +1,12 @@
+{
+  "name": "prayerwheelbar",
+  "version": "1.0.0",
+  "description": "8 Tibetan Prayer Wheels on a draggable horizontal bar",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}

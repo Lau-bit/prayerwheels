@@ -1,0 +1,12 @@
+{
+  "name": "prayerwheel",
+  "version": "1.0.0",
+  "description": "3D Tibetan Prayer Wheel with authentic Buddhist mantras",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}
